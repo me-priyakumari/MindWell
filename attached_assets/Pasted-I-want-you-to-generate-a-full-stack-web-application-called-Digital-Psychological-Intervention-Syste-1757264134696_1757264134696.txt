@@ -1,0 +1,103 @@
+I want you to generate a full-stack web application called “Digital Psychological Intervention System” for college students. The app should be ready-to-run locally and include frontend (React + TypeScript), backend (Django + Django REST Framework), MySQL database, and AI features.
+
+Please follow these requirements carefully:
+
+1. User Roles
+
+Student: login/signup, self-assess, mood tracker, journaling, lifestyle tracker, access resources, AI chat for coping strategies, connect to peers or counsellors.
+
+Senior/Peer Buddy: provide peer support and nudges for moderate-risk students.
+
+Admin: view anonymous analytics, trends, and monitor high-risk alerts.
+
+2. Core Features
+
+Authentication: Email/password login/signup, social login, optional OTP verification. Use JWT.
+
+Self-Assessment & Tracking: Mood tracker, journaling, lifestyle tracker. Include PHQ-9, GAD-7, GHQ screenings.
+
+Risk Engine: AI-powered (text + optional voice) to categorize risk as Low, Moderate, High, or Crisis.
+
+Interventions Based on Risk:
+
+Low Risk: Gamified dashboard (points, badges, streaks), motivational content.
+
+Moderate Risk: Self-care tools, mindfulness exercises, nudges, peer chat.
+
+High Risk: Crisis screen, AI chatbot, personalized coping kits, optional counsellor connection.
+
+Crisis/Suicidal Thoughts: “Get Help” button for immediate connection to helpline/counsellor.
+
+Peer Support Platform: Moderated forum, chat with senior buddies.
+
+Counsellor/Helpline Booking: Confidential appointment scheduling.
+
+Escalation & Follow-up: Automatic alerts to admin, trusted contacts, peer group notifications.
+
+Psychoeducational Resource Hub: Videos, audio guides, wellness tips in multiple languages.
+
+Admin Dashboard: Anonymous analytics, trends, regional reports, escalation alerts.
+
+3. Additional Features
+
+Gamification: points, badges, streaks.
+
+Multilingual support (regional languages).
+
+Optional offline support for college counsellors.
+
+AI chatbot using OpenAI API for coping strategies.
+
+Optional voice journaling using OpenAI Whisper or Google Speech-to-Text.
+
+Fully responsive design (desktop + mobile).
+
+4. Tech Stack
+
+Frontend: React + TypeScript + Tailwind CSS or Material UI.
+
+Backend: Django + Django REST Framework.
+
+Database: MySQL.
+
+Authentication: JWT.
+
+AI Integration: OpenAI API (chatbot, sentiment analysis, risk engine).
+
+Optional Docker setup for easier deployment.
+
+5. Deliverables
+
+Complete frontend and backend code.
+
+Database schema + sample data.
+
+Clear folder structure with instructions to run locally.
+
+Code fully commented for clarity.
+
+README with setup instructions (including virtual environment, npm install, migrations, environment variables).
+
+Optional Dockerfile and docker-compose setup.
+
+6. Additional Instructions
+
+Generate all files in one project structure ready-to-run.
+
+Include React pages/components: Login, Signup, Dashboard, Self-Assessment, Mood Tracker, Journal, Resources, Chatbot, Peer Support Forum, Admin Dashboard.
+
+Include Django APIs: authentication, assessments, mood tracking, journaling, resources, AI chatbot, peer support, admin analytics.
+
+Include sample MySQL database tables and seed data for users, assessments, moods, journals, resources, badges, and analytics.
+
+Use JWT for authentication in API and frontend.
+
+Include AI integration stubs for OpenAI chatbot and risk engine with placeholders for API keys.
+
+Include multilingual support stubs (e.g., i18n JSON files).
+
+Include comments for each major function, component, and API route.
+
+Goal
+
+The app should simulate a real-life student psychological support system, providing early detection, gamified motivation, AI-first aid, peer support, and data-driven insights for admins.
